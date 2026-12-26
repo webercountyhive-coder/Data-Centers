@@ -151,19 +151,53 @@ li a,td a,p a{overflow-wrap:anywhere}
 .hbx-shelf details.hbx-list li,.hbx-shelf details.hbx-list p{font-size:16px!important}
 @media(max-width:700px){main table,.wrap table,section table{display:block;overflow-x:auto;max-width:100%}main svg,section svg{max-width:100%;height:auto}}
 </style>
+<style>
+.hx{border:2px solid var(--line);border-radius:10px;padding:18px;margin:18px 0;background:#fff}
+.hx h4{margin:0 0 6px;font-size:24px;line-height:1.25}
+.hx .how{font-family:Arial,Helvetica,sans-serif;font-size:18px;margin:0 0 12px}
+.hx button:not(.tile){font-family:Arial,Helvetica,sans-serif;font-size:19px;line-height:1.3;min-height:48px;cursor:pointer;border:2px solid #14213d;background:#fff;color:#14213d;border-radius:8px;padding:10px 14px;margin:0 8px 8px 0;text-align:left}
+.hx button:not(.tile)[aria-pressed="true"],.hx button:not(.tile)[aria-expanded="true"]{background:#14213d;color:#fff}
+.hx button:focus-visible{outline:4px solid #7fb0ff;outline-offset:2px}
+.hx .out{font-size:20px;line-height:1.5;background:#eef3fb;border-left:6px solid #1f5fbf;border-radius:4px;padding:14px 16px;margin-top:8px}
+.hx .big{font-size:30px;font-weight:700;display:block}
+.hx .flow button:not(.tile){display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;width:100%;margin:0}
+.hx .flow .amt{font-size:28px;font-weight:700}
+.hx .flow .arr{text-align:center;font-size:26px;line-height:1.1;color:#1f5fbf}
+.hx .hbar{margin:10px 0;font-family:Arial,Helvetica,sans-serif;font-size:19px}
+.hx .hbar i{display:block;height:28px;border-radius:4px;background:#1f5fbf;min-width:4px;margin-top:3px}
+.hx .qz{border-top:1px solid var(--line);padding:14px 0 6px}
+.hx .qz b{display:block;font-size:21px;margin-bottom:8px}
+.hx img{display:block;width:100%;max-width:640px;height:auto;margin:0 auto;border-radius:8px}
+.mind{display:grid;gap:14px}
+.mind .hub{background:#14213d;color:#fff;border-radius:10px;padding:16px;text-align:center;font-size:26px;font-weight:700}
+.mind .br{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mind .nd{border:2px solid #1f5fbf;border-top-width:8px;border-radius:10px;padding:14px;font-size:19px;line-height:1.45}
+.mind .nd b{font-size:22px;display:block}
+.mind .nd.q{border-style:dashed}
+#saysnot .tile .b{font-size:20px;line-height:1.4}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{border:2px solid var(--line);border-radius:10px;padding:14px;font-size:19px;line-height:1.45;margin:0 0 10px}
+.steps li b{font-size:21px;display:block}
+.steps li.on{border-color:#1f5fbf;background:#eef3fb}
+.steps .tagx{font-family:Arial,Helvetica,sans-serif;font-weight:700;color:#1f5fbf}
+</style>
+<style>.pgbar{background:#14213d;padding:10px;display:flex;flex-wrap:wrap;gap:8px;font-family:Arial,Helvetica,sans-serif}.pgbar a{font-size:18px;line-height:1.25;min-height:46px;box-sizing:border-box;display:flex;align-items:center;padding:8px 14px;border-radius:8px;border:2px solid #fff;color:#fff!important;text-decoration:none}.pgbar a[aria-current]{background:#ffcd50;color:#14213d!important;border-color:#ffcd50}.pgbar a:focus-visible{outline:4px solid #7fb0ff;outline-offset:2px}</style>
+<style>.hb-bar .hb-name{font-size:20px}.hb-bar .hb-sub{font-size:16px;color:#D9C9A3}.hb-foot .hb-name{font-size:20px}.hb-foot .hb-sub{font-size:16px;color:#D9C9A3}.hb-foot{background:#14213D;color:#fff}.hb-line{color:#fff;font-size:17px}.hb-foot .hb-tag{color:#D9B45A;font-size:14px}.hb-small,.hb-small a{color:#D9B45A;font-size:15px}</style>
+<meta property="og:type" content="article"><meta property="og:site_name" content="Weber County Hive"><meta property="og:title" content="West Weber: Zoned for Data Centers, Now Talking Nuclear | The Weber County Hive"><meta property="og:description" content="Weber County made data centers a permitted use on West Weber port land in 2023. State law now lets big power users build their own plants. In 2026 the county began public talks on nuclear. What the records show, in order."><meta property="og:url" content="https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html"><meta property="og:image" content="https://weber-county-hive.github.io/graphics/2026-12-share-west-weber-nuclear.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://webercountyhive-coder.github.io/Data-Centers/weber-hive-dc-west-weber-nuclear.html">
 </head>
 <body>
-<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="hive-bee.png" alt="The Hive bee seal"><span><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span></span></a></div>
 <div class="hbx-slim"><span>Data Centers · DC 300.07</span><span><a href="index.html">← Data Centers home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
 
 
 
+<nav class="pgbar" aria-label="Power pages"><a href="weber-hive-dc-west-weber-nuclear.html" aria-current="page">1. West Weber</a><a href="weber-hive-dc-nuclear-projects.html">2. Utah's nuclear projects</a><a href="weber-hive-dc-statewide-power.html">3. Statewide power</a><a href="weber-hive-dc-oed-sb132.html">4. S.B. 132</a><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions.html">5. Nuclear questions</a></nav>
 <div class="wrap">
 <section class="hero">
   <div class="eyebrow">Data Centers · Case File · Weber County · Power Series 1 of 3</div>
   <h1>West Weber: Zoned for Data Centers, Now Talking Nuclear</h1>
   <p class="dek">In 2023, Weber County made data centers a permitted use on land in what became the West Weber inland port area. In 2025, a state law let big power users build their own power plants. In 2026, the county began public talks about nuclear power for the port. Here is what the records show, in order.</p>
-  <p class="dates">Posted Oct. 24, 2026 · Updated Oct. 24, 2026 · Page look updated Nov. 2, 2026</p>
+  <p class="dates">Posted Oct. 24, 2026 · Updated Dec. 25, 2026 (county and state records added)</p>
   <p class="tag">The Weber County Hive — We report public records. You decide.</p>
   <div class="stats">
     <div class="stat"><div class="n">8,785</div><div class="l">acres in the West Weber inland port project area</div></div>
@@ -179,7 +213,8 @@ li a,td a,p a{overflow-wrap:anywhere}
     <li>In 2023, landowners asked Weber County to add data centers to the uses allowed in the new M-T (Manufacturing and Technology) zone in western Weber County. The county approved it 3-0. Nobody spoke against it at either hearing.</li>
     <li>In 2025, S.B. 132 let any customer using 100 megawatts or more get power from its own private plant if Rocky Mountain Power can't serve it in time or on agreed terms.</li>
     <li>In August 2026, the county and the state energy office held a public symposium on nuclear power, framed around the port's need for electricity.</li>
-    <li>No data center or reactor has been proposed in West Weber. The county says no sites or projects have been discussed. The pieces that would allow one are already in place.</li>
+    <li>We have found no public proposal for a data center or reactor in West Weber. In August 2026, the county said no sites or projects had been discussed. The pieces that would allow one are already in place.</li>
+    <li><b>New, Dec. 24, 2026:</b> a planning checklist in the county's files, dated Nov. 16, 2026, is titled "Valar Atomics — Potential West Weber Development" and names a parcel. It is not an application or an approval. <a href="#valar">What it says, and what it doesn't</a>.</li>
   </ul>
 </div>
 
@@ -208,6 +243,7 @@ li a,td a,p a{overflow-wrap:anywhere}
   <li><span class="d">May 20, 2025</span>UIPA reports 30 active recruitment projects at West Weber. Prospects include advanced manufacturing, data centers and energy. <span class="lbl doc">UIPA news release</span></li>
   <li><span class="d">Dec. 15, 2025</span>UIPA's $5 million infrastructure loan to PCC Land LLC for West Weber sewer work is executed, after a first-round failure at the Legislature's Executive Appropriations Committee. <span class="lbl doc">UIPA letter to the Legislature</span></li>
   <li><span class="d">Aug. 5, 2026</span>Weber County and the Utah Office of Energy Development host a nuclear energy symposium at the Ogden Eccles Conference Center. <span class="lbl doc">County release, KUER, KSL</span></li>
+  <li><span class="d">Nov. 16, 2026</span>Date on a planning checklist in the county's files for a "Potential West Weber Development" by Valar Atomics. Released to the Hive Dec. 24, 2026. <span class="lbl doc">County records release 26-3145</span></li>
   <li><span class="d">Dec. 2026 or Jan. 2027</span>Planned county listening session on zoning and development policy. Date not set. <span class="lbl open">Upcoming</span></li>
 </ul>
 
@@ -216,7 +252,7 @@ flowchart TD
   A["<b>2023</b><br/>County zoning:<br/>data centers allowed<br/>by right in the M-T zone"] --> D["<b>The pieces now in place</b><br/>at West Weber"]
   B["<b>2025</b><br/>State law S.B. 132:<br/>100 MW+ users may<br/>get their own power plant"] --> D
   C["<b>2026</b><br/>County + state energy office:<br/>public talks on<br/>nuclear power for the port"] --> D
-  D --> E["<b>Not proposed yet</b><br/>No data center.<br/>No reactor.<br/>No site chosen."]
+  D --> E["<b>No public proposal found</b><br/>No data center.<br/>No reactor.<br/>One county checklist<br/>names a parcel."]
 </div>
 
 <h2>What was said in August</h2>
@@ -245,6 +281,67 @@ flowchart TD
 <div class="box">
   <h3>Update, Oct. 24, 2026: what the Inland Port Authority told lawmakers</h3>
   At an Oct. 21, 2026 legislative committee hearing, UIPA Executive Director Ben Hart said: <em>"At this juncture we are not actively recruiting data centers to the state."</em> He also said: <em>"We do have some data centers that are taking advantage of our infrastructure."</em> For comparison, UIPA's own May 2025 report listed data centers among West Weber's recruitment prospects, and Weber County made data centers a permitted use there in 2023. (Recording of the hearing; <a href="https://weber-county-hive.github.io/Unelected-Power/uipa-hearing-fact-check.html">UIPA hearing fact-check</a>)
+</div>
+
+<h2 id="valar">New: a county file names Valar Atomics and a parcel</h2>
+<p class="cap">Added Dec. 24, 2026. The file came with Weber County's answer to our records request 26-3145, which was about Powder Mountain. <a href="https://weber-county-hive.github.io/Transparency/records/weber-county-26-3145-summit-eden/utility-information-sources.pdf">Read the file (4 pages)</a>.</p>
+<div class="box">
+  <h3>What the file is</h3>
+  <ul>
+    <li>A work checklist titled "Valar Atomics — Potential West Weber Development." Valar is the reactor company behind the Ward 250 test reactor in Emery County.</li>
+    <li>Its first line is "ChatGPT said:", so an AI chatbot wrote the text. The file doesn't say who asked for it.</li>
+    <li>It lists questions to answer about natural gas, electric capacity, new substations and possible Westinghouse power. It shows 0 of 43 tasks done.</li>
+    <li>It includes a draft reply thanking the company for "follow-up questions regarding the potential West Weber site." We don't know whether it was sent.</li>
+  </ul>
+</div>
+<div class="box">
+  <h3>The parcel it names: 10-041-0015</h3>
+  <ul>
+    <li><b>Size:</b> 279.38 acres. <b>2026 market value:</b> $12,572,100. It is taxed as farmland, so the taxable value is $3,911 and the 2026 bill was $39.83.</li>
+    <li><b>Owner of record:</b> Litchfield Capital LLC, Mesa, Arizona, with trustee's deeds recorded Dec. 31, 2018 and Feb. 19, 2019. The file doesn't name the owner; confirming ownership is one of its tasks.</li>
+    <li><b>Location:</b> it is listed in the Little Mountain Zone of the state's West Weber inland port project area.</li>
+  </ul>
+  <p class="cap">Weber County Parcel Search, read Dec. 24, 2026; <a href="https://www.utah.gov/pmn/files/1456191.pdf">West Weber project area plan, June 25, 2026</a>, p. 26.</p>
+</div>
+<div class="box warn">
+  <h3>What this file does not show</h3>
+  <ul>
+    <li>That a reactor is planned here. The file never says what would be built.</li>
+    <li>That the county, the state or the landowner has approved, offered or agreed to anything.</li>
+    <li>That commissioners have discussed it. We found no mention of Valar in the minutes of eight county work sessions from Oct. 26 to Dec. 14, 2026.</li>
+    <li>That the county's August statement was wrong. The county said then that no sites or projects had been discussed. This file is dated three months later.</li>
+  </ul>
+</div>
+
+<div class="hx" id="saysnot"><h4>What the county file says, and what it doesn't</h4><p class="how">Tap a card to flip it.</p><div class="tiles"><button class="tile" type="button"><div class="in"><div class="f"><strong>What does it ask about?</strong><span>tap to flip</span></div><div class="b">Natural gas, electric capacity, new substations and Westinghouse power.</div></div></button><button class="tile" type="button"><div class="in"><div class="f"><strong>Does it say "reactor"?</strong><span>tap to flip</span></div><div class="b">No. It says "Development." It never says what would be built.</div></div></button><button class="tile" type="button"><div class="in"><div class="f"><strong>Is it an application?</strong><span>tap to flip</span></div><div class="b">No. It is a staff to-do list. It shows 0 of 43 tasks done.</div></div></button><button class="tile" type="button"><div class="in"><div class="f"><strong>Did the county agree to anything?</strong><span>tap to flip</span></div><div class="b">The file shows no approval, offer or agreement.</div></div></button><button class="tile" type="button"><div class="in"><div class="f"><strong>Who wrote it?</strong><span>tap to flip</span></div><div class="b">Its first line is "ChatGPT said:". It does not say who asked for it.</div></div></button><button class="tile" type="button"><div class="in"><div class="f"><strong>Does it name the landowner?</strong><span>tap to flip</span></div><div class="b">No. One task is to confirm who owns the parcel. County records list Litchfield Capital LLC.</div></div></button></div></div><div class="hx" id="ideatoapproval"><h4>From idea to approval: where the record is now</h4><ol class="steps"><li class="on"><b>1. Questions and planning</b><span class="tagx">On record here.</span> A checklist dated Nov. 16, 2026.</li><li class=""><b>2. An application</b>Someone files a plan with the county. We found none.</li><li class=""><b>3. Public notice and hearing, if the plan needs one</b>A use the zoning already permits may not need its own hearing. We found no notice for this parcel.</li><li class=""><b>4. A county decision</b>None on record.</li><li class=""><b>5. Federal approval, if it is a reactor</b>The NRC licenses commercial reactors. The Energy Department approved Valar's Emery County test reactor. <a href="https://weber-county-hive.github.io/Transparency/nrc-doe-reactor-rule.html">How that works</a>.</li></ol><p class="small">These are the usual steps, in general. The exact path depends on what is proposed, and nothing has been.</p></div><div class="hx" id="valarmap"><h4>Valar Atomics in Utah: what the records show</h4><div class="mind"><div class="hub">Valar Atomics</div><div class="br">
+<div class="nd"><b>Emery County</b>Test reactor. The Ward 250 is at the state-owned San Rafael Energy Lab. First chain reaction June 18, 2026.<br><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/san-rafael-lab.html">The records</a></div>
+<div class="nd"><b>Carbon County</b>State land lease approved Sept. 17, 2026, near Wellington: 480 acres to start, up to 640, for 50 years.<br><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/carbon-county-lease.html">The records</a></div>
+<div class="nd q"><b>Weber County</b>A checklist only, dated Nov. 16, 2026. It names a 279-acre parcel. No application, no approval.<br><a href="#valar">What it says</a></div>
+<div class="nd"><b>State tax credit</b>Up to $106,737,499 for its Emery County project, approved July 9, 2026 by the state economic development board. It is paid only after new state tax money comes in.<br><a href="https://www.utah.gov/pmn/files/1459733.pdf">Board materials</a> · <a href="https://www.utah.gov/pmn/files/1485627.docx">Minutes</a> · <a href="https://webercountyhive-coder.github.io/Nuclear-Energy/nuclear-questions.html">Our nuclear page</a></div>
+<div class="nd"><b>State Capitol</b>One registered lobbyist, since June 17, 2026 (register read Oct. 27).<br><a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#valar-atomics">Encyclopedia card</a></div>
+</div></div><p class="small">The dashed box means a planning record only. The parcel is outlined on <a href="#map">the map</a>.</p></div><div class="hx"><img src="https://weber-county-hive.github.io/graphics/2026-12-valar-in-utah-map-of-records.png" alt="Valar Atomics in Utah: a test reactor and an approved state tax credit in Emery County, a state land lease in Carbon County, and a planning checklist in Weber County." width="1600" height="2000" loading="lazy"><p class="small">Save or share this one.</p></div>
+<div class="box fair">
+  <h3>Three ways to look at it</h3>
+  <ul>
+    <li><strong>Could help the public:</strong> the checklist tells staff to get facts from the utilities first, and never to report uncommitted power as available. The county has said it wants jobs in this area.</li>
+    <li><strong>Could cost the public:</strong> the file raises power, gas and new substations. It doesn't say what they would cost or who would pay.</li>
+    <li><strong>Neutral, or not known yet:</strong> no application, price, water use or timeline is in the file. Early talks between a county and a company are common and need no public vote.</li>
+  </ul>
+</div>
+<div class="box">
+  <h3>First look at our five tests</h3>
+  <ul>
+    <li><strong>Transparency:</strong> the county released the file on request. We found no public mention of it before that.</li>
+    <li><strong>Money, environment, power, and who pays vs. who benefits:</strong> not graded. There is no proposal or decision to grade.</li>
+  </ul>
+</div>
+<div class="box">
+  <h3>Laws to know</h3>
+  <ul>
+    <li><strong>S.B. 132 (2025):</strong> how a user of 100 megawatts or more can get its own private power. <a href="weber-hive-dc-oed-sb132.html">How it works</a>.</li>
+    <li><strong>H.B. 110 (2027), Nuclear Regulatory Amendments:</strong> would require the state to regulate or license nuclear fuel cycle activities, if federal regulators authorize it. An interim committee recommended it 13-2, with 3 absent. <a href="https://le.utah.gov/Session/2027/bills/introduced/HB0110.pdf">Bill text</a>.</li>
+    <li><strong>S.B. 11 (2027):</strong> would remove the July 1, 2027 end date for the state's Nuclear Energy Consortium. The committee vote was 12-0, with 6 absent. <a href="https://le.utah.gov/Session/2027/bills/introduced/SB0011.pdf">Bill text</a>.</li>
+  </ul>
 </div>
 
 <h2>Who would get the power?</h2>
@@ -290,10 +387,16 @@ flowchart LR
   <div class="person"><b>Pat Burns</b>The only public speaker at the Aug. 8, 2023 hearing; said he liked this kind of business coming to the area. <a href="https://webercountyhive-coder.github.io/UIPA/little-mountain-service-area.html">Little Mountain Service Area →</a></div>
   <div class="person"><b>Chris Hayter</b>Symposium panelist. Founder of Hi Tech Solutions and Fulcrum Point Holdings, which have nuclear projects in Brigham City and Emery County. <a href="weber-hive-dc-statewide-power.html">Who keeps showing up →</a></div>
   <div class="person"><b>Heather McShane</b>Spokesperson, Utah Office of Energy Development. Said the outreach is meant to hear residents' fears and questions.</div>
-  <div class="person"><b>Jessika Clark</b>Weber County spokeswoman. Said no sites or projects have been discussed.</div>
+  <div class="person"><b>Jessika Clark</b>Weber County spokeswoman. Said in August 2026 that no sites or projects had been discussed.</div>
 </div>
 
 <h2>Questions to ask, and whom to ask</h2>
+<p><strong>How to reach the county:</strong> Weber County Commission Office, shalacy@co.weber.ut.us, (801) 399-8406, 2380 Washington Blvd., Ste. 360, Ogden. Or speak during public comment at a commission meeting.</p>
+<div class="q"><div class="who">Weber County Economic Development</div>What did Valar Atomics ask the county about parcel 10-041-0015, and what was the county's answer?</div>
+<div class="q"><div class="who">Weber County Commission</div>Have commissioners been told about it, and when would the public hear about a proposal for that land?</div>
+<div class="q"><div class="who">Weber County Economic Development</div>Who asked an AI chatbot for the checklist, and was the draft reply to the company ever sent?</div>
+<div class="q"><div class="who">Weber County Economic Development</div>Does the owner of parcel 10-041-0015 know the county file names that land?</div>
+<div class="q"><div class="who">Rocky Mountain Power</div>The checklist raises new substations. Who would pay for them?</div>
 <div class="q"><div class="who">Weber County Planning Division</div>Who applied for ZTA 2023-05, the 2023 change that made data centers a permitted use in the M-T zone?</div>
 <div class="q"><div class="who">Weber County Commission</div>Will the December/January listening session include the 2023 data center permission and whether data centers should need a conditional use permit?</div>
 <div class="q"><div class="who">Weber County Commission</div>If a power plant is built for the port, would it sell power to the public grid, or serve only port tenants?</div>
@@ -303,6 +406,10 @@ flowchart LR
 <div class="connects">
   <h3>Where this connects</h3>
   <ul>
+    <li><strong>In The Hive Encyclopedia:</strong> <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#valar-atomics">Valar Atomics</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#litchfield-capital-llc">Litchfield Capital LLC</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#stephanie-russell">Stephanie Russell</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#utah-inland-port-authority">Utah Inland Port Authority</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/encyclopedia.html#lmsa">Little Mountain Service Area</a></li>
+    <li><a href="https://weber-county-hive.github.io/Transparency/powder-mountain-rewritten-agreement.html#countyfile">Powder Mountain: what the county's own file shows</a> (Transparency): the rest of the same county release</li>
+    <li><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/san-rafael-lab.html">The San Rafael Energy Lab</a> (Nuclear Energy): where Valar's test reactor is</li>
+    <li><a href="https://webercountyhive-coder.github.io/Nuclear-Energy/carbon-county-lease.html">Carbon County, the Wellington lease</a> (Nuclear Energy): Valar's state land lease, 480 acres to start and up to 640</li>
     <li><a href="weber-hive-dc-nuclear-projects.html">Utah's Nuclear Projects and the Data Centers Behind Them</a> (Power Series 2 of 3)</li>
     <li><a href="weber-hive-dc-statewide-power.html">It's Happening Statewide</a> (Power Series 3 of 3)</li>
     <li><a href="weber-hive-dc-oed-sb132.html">Data Centers &amp; S.B. 132</a>: the two paths for powering a data center</li>
@@ -326,6 +433,9 @@ flowchart LR
 <details>
 <summary>Sources and how they were read</summary>
 <ul>
+  <li>Weber County, "Utility Information Sources.pdf," released Dec. 24, 2026 on request 26-3145; the PDF's own creation date is Nov. 16, 2026 — <a href="https://weber-county-hive.github.io/Transparency/records-we-asked-for.html">Records We Asked For</a>. Read in full.</li>
+  <li>Weber County Parcel Search, parcel 100410015, read Dec. 24, 2026 — <a href="https://webercountyutah.gov/parcelsearch/">webercountyutah.gov</a>.</li>
+  <li>Weber County Commission work session minutes, Oct. 26, Nov. 2, 9, 16, 23 and 30, and Dec. 7 and 14, 2026 — <a href="https://webercountyutah.gov/Transparency/work_session/work_session_minutes_archive.php">webercountyutah.gov</a>. Searched as text.</li>
   <li>Western Weber Planning Commission, minutes, Aug. 8, 2023, item 3.1 ZTA 2023-05 — <a href="https://webercountyutah.gov/planning/documents/uploads/2023%20WWPC%208-8%20Minutes.docx.pdf">webercountyutah.gov</a>. Read from PDF text.</li>
   <li>Weber County Commission, minutes, Sept. 19, 2023, items H2–H5, Ordinance 2023-28 — <a href="https://www3.co.weber.ut.us/min_pdf/min_09192023.pdf">co.weber.ut.us</a>. Read from PDF text.</li>
   <li>Western Weber Planning Commission, public notice, Dec. 13, 2022 (GPA 2022-01, ZTA 2022-04, ZMA 2022-03) — <a href="https://www.utah.gov/pmn/sitemap/notice/799047.html">utah.gov/pmn</a>. Notice read in full. The attached packet (<a href="https://www.utah.gov/pmn/files/920185.pdf">920185.pdf</a>) returned no text; it appears to be scanned and is <strong>unread</strong>, not blank.</li>
@@ -348,7 +458,7 @@ flowchart LR
 
 
 <div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
-<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Tips and corrections: <a href="mailto:webercountyhive@gmail.com">webercountyhive@gmail.com</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Data Centers home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Weber County Hive</span><span class="hb-sub">Utah Hive Politics</span><span class="hb-tag">Local roots &middot; Statewide reporting &middot; Public records &middot; You decide</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-follow" style="margin:14px 0;font:20px/1.7 Arial,Helvetica,sans-serif"><b style="color:#D9B45A">Follow the Hive:</b> <a href="https://webercountyhive.substack.com/subscribe" style="color:#fff">Subscribe free on Substack</a> · <a href="https://www.youtube.com/@uthive" style="color:#fff">YouTube @uthive</a> · <a href="https://www.instagram.com/uthivepolitics/" style="color:#fff">Instagram @uthivepolitics</a> · <a href="https://www.facebook.com/1143312335530461" style="color:#fff">Facebook: Weber County Hive</a> · <a href="https://www.tiktok.com/@uthivepolitics" style="color:#fff">TikTok @uthivepolitics</a> · <a href="https://bsky.app/profile/webercountyhive.bsky.social" style="color:#fff">Bluesky</a></p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Tips and corrections: <a href="mailto:webercountyhive@gmail.com">webercountyhive@gmail.com</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">Data Centers home</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
 <script src="dc-shelf.js?v=1"></script>
 
 
@@ -372,6 +482,7 @@ try{(function(){
     [41.16,-112.2,'Ogden Bay Waterfowl Management Area','State wildlife management area south of the project area.'],
     [41.2216,-111.9718,'Ogden Eccles Conference Center','Site of the Aug. 5, 2026 nuclear energy symposium, co-hosted by Weber County and the Utah Office of Energy Development.']
   ];
+  L.polygon([[41.2445,-112.1997],[41.2357,-112.1997],[41.2357,-112.2082],[41.2379,-112.2091],[41.2401,-112.2141],[41.2446,-112.2141]],{color:'#14213d',weight:3,fillColor:'#1f5fbf',fillOpacity:.35}).addTo(map).bindPopup('<b>Parcel 10-041-0015</b><br>279.38 acres, named in the county checklist. Outline from Weber County GIS, simplified. No application is on record.');
   pins.forEach(function(p){L.marker([p[0],p[1]]).addTo(map).bindPopup('<b>'+p[2]+'</b><br>'+p[3]);});
 })()}catch(e){console.warn('map',e);}
 </script>
